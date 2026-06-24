@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temp preview files
+chryse-preview*.jpg
+manet-*-preview.jpg
+chryse-*-preview.jpg
+chryse-upright.jpg
+
+# Large source images (keep processed versions only)
+assets/chryse-kiss-2.jpg
+assets/chryse-kiss.jpg
+assets/chryse-poster.jpg
+assets/manet-image.jpg
+assets/manet-lilac-rose.jpg
+assets/manet-poster.jpg
+assets/hero-bg.jpg
